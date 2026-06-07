@@ -1,5 +1,9 @@
-function makeTransaction(quantity, priceperDroid) {}
+const listItems = document.querySelectorAll(".item");
+console.log(`Number of categories: ${listItems.length}`);
 
-console.log(makeTransaction(5, 3000)); // "You ordered 5 droids worth 15000 credits!"
-console.log(makeTransaction(3, 1000)); // "You ordered 3 droids worth 3000 credits!"
-console.log(makeTransaction(10, 500)); // "You ordered 10 droids worth 5000 credits!"
+listItems.forEach((item) => {
+  const heading = item.querySelector("h2").textContent;
+  const amount = item.querySelector("ul").children.length;
+  console.log(`Category: ${heading}`);
+  console.log(`Elements: ${amount}`);
+});
